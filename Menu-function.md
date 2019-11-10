@@ -3,6 +3,7 @@ The menu component can be used by the clarifyMenu function.
 
 ### Menu Syntax
 `clarifyMenu(openNode,htmlContent,width,direction,closeOnClick);`
+
 The openNode parameter specifies the html element to serve as the button to open the menu.
 
 The htmlContent parameter specifies the html content of the menu.
