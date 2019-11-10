@@ -4,4 +4,5 @@
 [Disabled](https://github.com/infinitum-tech/clarify-ui/wiki/Disabled-CSS-Class)  
 ## Javascript Elements
 [Menu Function](https://github.com/infinitum-tech/clarify-ui/wiki/Menu-function)  
-[Modal Function](https://github.com/infinitum-tech/clarify-ui/wiki/Modal-Function)
+[Modal Function](https://github.com/infinitum-tech/clarify-ui/wiki/Modal-Function)  
+[Confirm Function](https://github.com/infinitum-tech/clarify-ui/wiki/Confirm-Function)
