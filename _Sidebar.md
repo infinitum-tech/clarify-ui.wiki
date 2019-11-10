@@ -6,3 +6,5 @@
 [Menu Function](https://github.com/infinitum-tech/clarify-ui/wiki/Menu-function)  
 [Modal Function](https://github.com/infinitum-tech/clarify-ui/wiki/Modal-Function)  
 [Confirm Function](https://github.com/infinitum-tech/clarify-ui/wiki/Confirm-Function)
+## Javascript Functions
+[Pressed Method](https://github.com/infinitum-tech/clarify-ui/wiki/Pressed-Method)
