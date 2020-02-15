@@ -1,6 +1,7 @@
 ## [Home](https://github.com/infinitum-tech/clarify-ui/wiki)
 ## CSS Classes  
 [Button](https://github.com/infinitum-tech/clarify-ui/wiki/Button-CSS-Class)  
+[Card](https://github.com/infinitum-tech/clarify-ui/wiki/Card-CSS-Class)   
 [Disabled](https://github.com/infinitum-tech/clarify-ui/wiki/Disabled-CSS-Class)  
 [Toggle Switch](https://github.com/infinitum-tech/clarify-ui/wiki/Toggle-CSS-Class)  
 ## Javascript UI Elements
